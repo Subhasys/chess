@@ -1,0 +1,1 @@
+Hi guys, this is me trying to make a chess game for csi game dev task. most of the code is present in the chess.gd under assests. I used godot game engine to make this game. you need to use godot engine to run the game as it has not been exported as of yet. 
