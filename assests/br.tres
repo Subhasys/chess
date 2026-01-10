@@ -1,0 +1,7 @@
+[gd_resource type="AtlasTexture" load_steps=2 format=3 uid="uid://dusjncxn55ok1"]
+
+[ext_resource type="Texture2D" uid="uid://rj7yi2lqanpn" path="res://assests/ChessPiecesArray.png" id="1_xrrru"]
+
+[resource]
+atlas = ExtResource("1_xrrru")
+region = Rect2(120, 0, 60, 60)
